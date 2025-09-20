@@ -10,6 +10,8 @@ Before you begin, you'll need an OpenAI API key - [create one in the dashboard h
 cp .env.example .env
 ```
 
+You need to set the OPENAI_API_KEY in the .env file.
+
 Running this application locally requires [Node.js](https://nodejs.org/) to be installed. Install dependencies for the application with:
 
 ```bash
@@ -19,7 +21,7 @@ npm install
 Start the application server with:
 
 ```bash
-npm run dev
+npm start
 ```
 
 This should start the console application on [http://localhost:3000](http://localhost:3000).
